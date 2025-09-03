@@ -45,4 +45,4 @@ This script automates the integration between **Azure Active Directory (Azure AD
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/azure-dayforce-integration.git
+   git clone https://github.com/Mohak4/Dayforce-Azure-Integration.git
